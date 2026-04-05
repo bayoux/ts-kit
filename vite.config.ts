@@ -13,6 +13,7 @@ const entries: Record<string, string> = {
   "string/index": resolve(__dirname, "src/string/index.ts"),
   "number/index": resolve(__dirname, "src/number/index.ts"),
   "function/index": resolve(__dirname, "src/function/index.ts"),
+  "is/index": resolve(__dirname, "src/is/index.ts"),
 };
 
 export default defineConfig({

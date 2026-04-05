@@ -1,0 +1,16 @@
+export { isString } from "./isString";
+export { isNumber } from "./isNumber";
+export { isNaN } from "./isNaN";
+export { isObject } from "./isObject";
+export { isNil } from "./isNil";
+export { isNull } from "./isNull";
+export { isUndefined } from "./isUndefined";
+export { isBoolean } from "./isBoolean";
+export { isBigInt } from "./isBigInt";
+export { isSymbol } from "./isSymbol";
+export { isFunction } from "./isFunction";
+export { isArray } from "./isArray";
+export { isDate } from "./isDate";
+export { isRegExp } from "./isRegExp";
+export { isPlainObject } from "./isPlainObject";
+export { isEmpty } from "./isEmpty";
