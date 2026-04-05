@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    /* ─── Target ─────────────────────────────────────── */
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler", // vite/esbuild-compatible
+
+    /* ─── Emit (dts plugin handles the output) ────────── */
+    "declaration": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": true,
+    "outDir": "./dist",
+    "rootDir": "./src",
+
+    /* ─── Strictness ─────────────────────────────────── */
+    "strict": true,
+    "noUncheckedIndexedAccess": true, // arr[0] → T | undefined
+    "exactOptionalPropertyTypes": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* ─── Imports ────────────────────────────────────── */
+    "verbatimModuleSyntax": true, // import type — обязателен
+    "isolatedModules": true, // совместимость с esbuild
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": false, // не нужен при ESM-first
+
+    /* ─── Paths ──────────────────────────────────────── */
+    "baseUrl": ".",
+    "paths": {
+      "@utilis/*": ["src/*"]
+    },
+
+    /* ─── Skip lib check для скорости ───────────────── */
+    "skipLibCheck": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist", "**/*.test.ts"]
+}
