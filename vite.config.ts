@@ -14,6 +14,7 @@ const entries: Record<string, string> = {
   "number/index": resolve(__dirname, "src/number/index.ts"),
   "function/index": resolve(__dirname, "src/function/index.ts"),
   "is/index": resolve(__dirname, "src/is/index.ts"),
+  "types/index": resolve(__dirname, "src/types/index.ts"),
 };
 
 export default defineConfig({

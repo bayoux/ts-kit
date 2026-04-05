@@ -47,6 +47,10 @@
     "./is": {
       "import": "./dist/is/index.js",
       "types": "./dist/is/index.d.ts"
+    },
+    "./types": {
+      "import": "./dist/types/index.js",
+      "types": "./dist/types/index.d.ts"
     }
   },
   "module": "./dist/index.js",
